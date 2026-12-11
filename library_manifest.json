@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "generated_at": "2026-12-11T09:00:42Z",
+  "version": "1.0.1",
+  "generated_at": "2026-12-11T11:47:12Z",
   "repo": "IntuMedix/intumedix-medical-library",
   "release_tag": "v1.0.0",
   "concepts": {
@@ -24,5 +24,65 @@
     "sha256_raw": "18832966ee668f89caacef51860f73884b7ac99da4644df7c81ddaa5935650a2",
     "entries_count": 149777,
     "reverse_index_count": 293119
+  },
+  "changelog": "Registered add-on & incremental library update metadata (v3.9.0)",
+  "delta_packages": [],
+  "extra_files": [],
+  "addons": {
+    "intumedix_medhover": {
+      "package": "intumedix_medhover",
+      "name": "IntuScope & IntuPDF — Offline Medical Encyclopedia, Guidelines Hub & PDF Studio",
+      "version": "3.9.0",
+      "asset_name": "IntuScope_IntuPDF_v3.9.0.ankiaddon",
+      "size_bytes": 10509939,
+      "sha256": "2e48bf1907f5cf396f1ac7c7ac7030c8131434fc99f5c363cf34464c00d15772",
+      "download_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/download/v1.0.0/IntuScope_IntuPDF_v3.9.0.ankiaddon",
+      "updated_at": "2026-12-11T11:47:12Z",
+      "notes": "Registered add-on & incremental library update metadata (v3.9.0)"
+    },
+    "intumedix_media_suite": {
+      "package": "intumedix_media_suite",
+      "name": "IntuWeb — Smart Browser, Video Downloader & Keyword Hub",
+      "version": "1.12.2",
+      "asset_name": "IntuWeb_v1.12.2.ankiaddon",
+      "size_bytes": 384983,
+      "sha256": "d23ccf81f95a562ead51cc5001a755e9a7691d6922f85011cb8666d741e45b49",
+      "download_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/download/v1.0.0/IntuWeb_v1.12.2.ankiaddon",
+      "updated_at": "2026-12-11T11:47:12Z",
+      "notes": "Registered add-on & incremental library update metadata (v3.9.0)"
+    },
+    "intumedix_notebooklm": {
+      "package": "intumedix_notebooklm",
+      "name": "IntuNotebookLM — AI Study Studio, Smart Source Splitter & Anki/PDF Bridge",
+      "version": "1.1.6",
+      "asset_name": "IntuNotebookLM_v1.1.6.ankiaddon",
+      "size_bytes": 624581,
+      "sha256": "f19a83f57ea8fe45c631f80bba52578a353c884c93bd2752e35eba35e260d795",
+      "download_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/download/v1.0.0/IntuNotebookLM_v1.1.6.ankiaddon",
+      "updated_at": "2026-12-11T11:47:12Z",
+      "notes": "Registered add-on & incremental library update metadata (v3.9.0)"
+    },
+    "intumedix_save_image": {
+      "package": "intumedix_save_image",
+      "name": "IntuSave & IntuBoard — Card Snapshot, Native Screenshot & Whiteboard Engine",
+      "version": "1.2.0",
+      "asset_name": "IntuSave_IntuBoard_v1.2.0.ankiaddon",
+      "size_bytes": 103313,
+      "sha256": "38ce7f73f03fb9dbcc9970461379e58589917868f88b9ffc196f7de360d94d7b",
+      "download_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/download/v1.0.0/IntuSave_IntuBoard_v1.2.0.ankiaddon",
+      "updated_at": "2026-12-11T11:47:12Z",
+      "notes": "Registered add-on & incremental library update metadata (v3.9.0)"
+    },
+    "intumedix_pdf_builder": {
+      "package": "intumedix_pdf_builder",
+      "name": "IntuMedix PDF Exporter — تجميع الصور إلى PDF احترافي",
+      "version": "2.0.0",
+      "asset_name": "intumedix_pdf_builder_v2.0.0.ankiaddon",
+      "size_bytes": 12211,
+      "sha256": "956503b7beaa133f215e73374dd31e0dd56effa58ad3da9c1752c898d84c2e0b",
+      "download_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/download/v1.0.0/intumedix_pdf_builder_v2.0.0.ankiaddon",
+      "updated_at": "2026-12-11T11:47:12Z",
+      "notes": "Registered add-on & incremental library update metadata (v3.9.0)"
+    }
   }
 }
