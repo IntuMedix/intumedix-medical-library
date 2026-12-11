@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "generated_at": "2026-12-11T19:15:22Z",
+  "version": "1.0.3",
+  "generated_at": "2026-12-11T21:47:40Z",
   "repo": "IntuMedix/intumedix-medical-library",
   "release_tag": "v1.0.0",
   "concepts": {
@@ -13,7 +13,12 @@
     "drugs_count": 511,
     "images_count": 296,
     "packages_count": 12,
-    "files_in_zip": 621
+    "files_in_zip": 621,
+    "fast_asset": "intumedix_full_concepts_fast.zip",
+    "fast_size_bytes": 124735678,
+    "fast_sha256": "f3d70b1c6e55806718058c4e81d2dc15cbf56afa4fd01ef33014ffe1935ad794",
+    "fast_format": "slim_zip_lzma",
+    "fast_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/latest/download/intumedix_full_concepts_fast.zip"
   },
   "dictionary": {
     "asset": "medical_dictionary_full.db.gz",
@@ -23,22 +28,27 @@
     "sha256_gz": "599c83e965d972a1e040e29753550875de6ae6919f144a5548ba07decee83b6e",
     "sha256_raw": "18832966ee668f89caacef51860f73884b7ac99da4644df7c81ddaa5935650a2",
     "entries_count": 149777,
-    "reverse_index_count": 293119
+    "reverse_index_count": 293119,
+    "fast_asset": "medical_dictionary_fast.db.xz",
+    "fast_size_bytes": 8963756,
+    "fast_sha256": "12ae25744acb60c9a5446a68b4086e7352c082d020626f56c395a7583af4bede",
+    "fast_format": "slim_xz",
+    "fast_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/latest/download/medical_dictionary_fast.db.xz"
   },
-  "changelog": "v3.9.1: Accurate update detection for starter concepts & 34MB dictionary",
+  "changelog": "v3.10.0: Multi-stream parallel downloader + 3.4x smaller dictionary & slimmed LZMA encyclopedia",
   "delta_packages": [],
   "extra_files": [],
   "addons": {
     "intumedix_medhover": {
       "package": "intumedix_medhover",
       "name": "IntuScope & IntuPDF — Offline Medical Encyclopedia, Guidelines Hub & PDF Studio",
-      "version": "3.9.1",
-      "asset_name": "IntuScope_IntuPDF_v3.9.1.ankiaddon",
-      "size_bytes": 10510777,
-      "sha256": "bf926b4119db5dab25b5f17dd2777ec336050acaf0c2bfaa06fb1841f6494a34",
-      "download_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/download/v1.0.0/IntuScope_IntuPDF_v3.9.1.ankiaddon",
-      "updated_at": "2026-12-11T19:15:22Z",
-      "notes": "v3.9.1: Accurate update detection for starter concepts & 34MB dictionary"
+      "version": "3.10.0",
+      "asset_name": "IntuScope_IntuPDF_v3.10.0.ankiaddon",
+      "size_bytes": 10517618,
+      "sha256": "fad157901619e6b4403864db3c3d94904ec77bbd68e9d8594be53e1c5efdd23e",
+      "download_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/download/v1.0.0/IntuScope_IntuPDF_v3.10.0.ankiaddon",
+      "updated_at": "2026-12-11T21:47:40Z",
+      "notes": "v3.10.0: Multi-stream parallel downloader + 3.4x smaller dictionary & slimmed LZMA encyclopedia"
     },
     "intumedix_media_suite": {
       "package": "intumedix_media_suite",
