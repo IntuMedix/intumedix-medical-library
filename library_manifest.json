@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-11T09:00:42Z",
+  "repo": "IntuMedix/intumedix-medical-library",
+  "release_tag": "v1.0.0",
+  "concepts": {
+    "asset": "intumedix_full_concepts.zip",
+    "url": "https://github.com/IntuMedix/intumedix-medical-library/releases/latest/download/intumedix_full_concepts.zip",
+    "compressed_bytes": 217631876,
+    "master_db_bytes": 592154624,
+    "sha256": "0d212581519e77d2ac1c8986fb7b8d4b215a0871269459e0da8d9bff2670f00c",
+    "concepts_count": 63349,
+    "drugs_count": 511,
+    "images_count": 296,
+    "packages_count": 12,
+    "files_in_zip": 621
+  },
+  "dictionary": {
+    "asset": "medical_dictionary_full.db.gz",
+    "url": "https://github.com/IntuMedix/intumedix-medical-library/releases/latest/download/medical_dictionary_full.db.gz",
+    "compressed_bytes": 30472064,
+    "raw_bytes": 79912960,
+    "sha256_gz": "599c83e965d972a1e040e29753550875de6ae6919f144a5548ba07decee83b6e",
+    "sha256_raw": "18832966ee668f89caacef51860f73884b7ac99da4644df7c81ddaa5935650a2",
+    "entries_count": 149777,
+    "reverse_index_count": 293119
+  }
+}
