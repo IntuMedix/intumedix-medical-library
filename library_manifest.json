@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "generated_at": "2026-12-11T11:47:12Z",
+  "version": "1.0.2",
+  "generated_at": "2026-12-11T19:15:22Z",
   "repo": "IntuMedix/intumedix-medical-library",
   "release_tag": "v1.0.0",
   "concepts": {
@@ -25,20 +25,20 @@
     "entries_count": 149777,
     "reverse_index_count": 293119
   },
-  "changelog": "Registered add-on & incremental library update metadata (v3.9.0)",
+  "changelog": "v3.9.1: Accurate update detection for starter concepts & 34MB dictionary",
   "delta_packages": [],
   "extra_files": [],
   "addons": {
     "intumedix_medhover": {
       "package": "intumedix_medhover",
       "name": "IntuScope & IntuPDF — Offline Medical Encyclopedia, Guidelines Hub & PDF Studio",
-      "version": "3.9.0",
-      "asset_name": "IntuScope_IntuPDF_v3.9.0.ankiaddon",
-      "size_bytes": 10509939,
-      "sha256": "2e48bf1907f5cf396f1ac7c7ac7030c8131434fc99f5c363cf34464c00d15772",
-      "download_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/download/v1.0.0/IntuScope_IntuPDF_v3.9.0.ankiaddon",
-      "updated_at": "2026-12-11T11:47:12Z",
-      "notes": "Registered add-on & incremental library update metadata (v3.9.0)"
+      "version": "3.9.1",
+      "asset_name": "IntuScope_IntuPDF_v3.9.1.ankiaddon",
+      "size_bytes": 10510777,
+      "sha256": "bf926b4119db5dab25b5f17dd2777ec336050acaf0c2bfaa06fb1841f6494a34",
+      "download_url": "https://github.com/IntuMedix/intumedix-medical-library/releases/download/v1.0.0/IntuScope_IntuPDF_v3.9.1.ankiaddon",
+      "updated_at": "2026-12-11T19:15:22Z",
+      "notes": "v3.9.1: Accurate update detection for starter concepts & 34MB dictionary"
     },
     "intumedix_media_suite": {
       "package": "intumedix_media_suite",
